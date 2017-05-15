@@ -1,1 +1,1 @@
-Welcome to the xmrig wiki!
+[Threads configuration](https://github.com/xmrig/xmrig/wiki/Threads)
