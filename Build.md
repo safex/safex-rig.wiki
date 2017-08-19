@@ -44,7 +44,7 @@ mkdir build
 cd build
 cmake .. -G "Visual Studio 15 2017 Win64" -T v140_xp -DCMAKE_BUILD_TYPE=Release -DUV_INCLUDE_DIR=c:\<path>\libuv\include -DUV_LIBRARY=c:\<path>\libuv\Release\lib\libuv.lib
 ```
-It will create Visual Studio Solution file **xmrig-proxy.sln**.
+It will create Visual Studio Solution file **xmrig.sln**.
 
 ## OS X
 You need XCode and Homebrew installed.
