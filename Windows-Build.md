@@ -1,5 +1,3 @@
-* [Ubuntu](https://github.com/xmrig/xmrig/wiki/Ubuntu-Build)
-
 ## Windows
 There two options Microsoft Visual Studio 2015+ or [MSYS2](http://www.msys2.org/) both required [libuv](https://github.com/libuv/libuv) build and cmake.
 
