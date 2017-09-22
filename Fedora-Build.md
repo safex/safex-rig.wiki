@@ -1,4 +1,4 @@
-## Fedora 25/26
+## Fedora 25 or 26
 ```bash
 sudo dnf install -y git cmake gcc gcc-c++ libuv-static libstdc++-static
 git clone https://github.com/xmrig/xmrig.git
