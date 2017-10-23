@@ -1,4 +1,3 @@
-## Windows
 There two options **Microsoft Visual Studio 2015/2017** or [MSYS2](http://www.msys2.org/) both required [libuv](https://github.com/libuv/libuv) build and cmake.
 
 * You can use prebuilt dependencies for your builds https://github.com/xmrig/xmrig-deps/releases.
