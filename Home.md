@@ -3,6 +3,7 @@
 * [Build instructions](https://github.com/xmrig/xmrig/wiki/Build)
   * [Ubuntu](https://github.com/xmrig/xmrig/wiki/Ubuntu-Build)
   * [Fedora](https://github.com/xmrig/xmrig/wiki/Fedora-Build)
+  * [CentOS](https://github.com/xmrig/xmrig/wiki/CentOS-Build)
   * [Windows](https://github.com/xmrig/xmrig/wiki/Windows-Build)
   * [OS X](https://github.com/xmrig/xmrig/wiki/OS-X-Build)
   * [FreeBSD](https://github.com/xmrig/xmrig/wiki/FreeBSD-Build)
