@@ -16,6 +16,8 @@ pacman -S mingw-w64-x86_64-pkg-config
 ```
 CMake build:
 ```
+mkdir build
+cd build
 cmake .. -G "Unix Makefiles" -DXMRIG_DEPS=c:/xmrig-deps/gcc/x64
 make
 ```
@@ -32,6 +34,8 @@ pacman -S mingw-w64-i686-pkg-config
 ```
 CMake build:
 ```
+mkdir build
+cd build
 cmake .. -G "Unix Makefiles" -DXMRIG_DEPS=c:/xmrig-deps/gcc/x86
 make
 ```
