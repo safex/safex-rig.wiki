@@ -15,4 +15,4 @@ make
 * `-DWITH_AEON=OFF` Disable CryptoNight-Lite support.
 * `-DWITH_HTTPD=OFF` Build without built in http server and API.
 * `-DWITH_TLS=OFF` Disable SSL/TLS support.
-* `-WITH_ASM=OFF` Disable ASM accelerated `cryptonight/2`.
+* `-DWITH_ASM=OFF` Disable ASM accelerated `cryptonight/2`.
