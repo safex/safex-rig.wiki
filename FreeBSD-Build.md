@@ -45,3 +45,5 @@ make
 * `-DWITH_HTTPD=OFF` Build without built-in httpd and API.
 * `-DUV_LIBRARY=/usr/local/lib/libuv.a` Use static libuv version.
 * `-DMHD_LIBRARY=/usr/local/lib/libmicrohttpd.a` Use static libmicrohttpd version.
+* `-DWITH_TLS=OFF` Disable SSL/TLS support.
+* `-DWITH_ASM=OFF` Disable ASM accelerated `cryptonight/2`.
