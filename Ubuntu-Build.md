@@ -28,3 +28,5 @@ cmake .. -DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7
 * `-DWITH_AEON=OFF` Disable CryptoNight-Lite support.
 * `-DWITH_HTTPD=OFF` Build without built in http server and API.
 * `-DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a` Use static libuv version.
+* `-DWITH_TLS=OFF` Disable SSL/TLS support.
+* `-DWITH_ASM=OFF` Disable ASM accelerated `cryptonight/2`.
