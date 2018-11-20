@@ -6,7 +6,7 @@ git clone https://github.com/xmrig/xmrig.git
 cd xmrig
 mkdir build
 cd build
-cmake ..
+cmake .. -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl
 make
 ```
 
