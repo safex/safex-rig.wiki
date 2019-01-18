@@ -1,7 +1,7 @@
 ## OS X
 You need **Xcode** and **Homebrew** installed.
 ```
-brew install cmake libuv libmicrohttpd
+brew install cmake libuv libmicrohttpd openssl
 git clone https://github.com/xmrig/xmrig.git
 cd xmrig
 mkdir build
