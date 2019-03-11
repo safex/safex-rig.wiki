@@ -15,8 +15,4 @@ make
 
 ## Additional CMake options
 
-* `-DWITH_LIBCPUID=OFF` Disable libcpuid. Auto configuration of CPU after this will be very limited.
-* `-DWITH_AEON=OFF` Disable CryptoNight-Lite support.
-* `-DWITH_HTTPD=OFF` Build without built in http server and API.
-* `-DWITH_TLS=OFF` Disable SSL/TLS support.
-* `-DWITH_ASM=OFF` Disable ASM accelerated `cryptonight/2`.
+* https://github.com/xmrig/xmrig/wiki/Windows-Build#additional-cmake-options
