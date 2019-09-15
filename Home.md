@@ -5,5 +5,5 @@
   * [Fedora](https://github.com/xmrig/xmrig/wiki/Fedora-Build)
   * [CentOS](https://github.com/xmrig/xmrig/wiki/CentOS-Build)
   * [Windows](https://github.com/xmrig/xmrig/wiki/Windows-Build)
-  * [OS X](https://github.com/xmrig/xmrig/wiki/OS-X-Build)
+  * [macOS](https://github.com/xmrig/xmrig/wiki/macOS-Build)
   * [FreeBSD](https://github.com/xmrig/xmrig/wiki/FreeBSD-Build)
