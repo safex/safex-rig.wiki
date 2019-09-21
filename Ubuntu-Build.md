@@ -2,9 +2,7 @@
 ```bash
 sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev libhwloc-dev
 git clone https://github.com/xmrig/xmrig.git
-cd xmrig
-mkdir build
-cd build
+cd xmrig && mkdir build && cd build
 cmake ..
 make
 ```
