@@ -1,4 +1,4 @@
-## Ubuntu 16.04 Xenial Xerus
+## Ubuntu 16.04+
 ```bash
 sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev libssl-dev libhwloc-dev
 git clone https://github.com/xmrig/xmrig.git
