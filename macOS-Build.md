@@ -1,4 +1,6 @@
 ## macOS
+**Recent version of this page https://xmrig.com/docs/miner/macos-build.**
+
 You need [Homebrew](https://brew.sh/) installed.
 ```
 brew install cmake libuv libmicrohttpd openssl hwloc
