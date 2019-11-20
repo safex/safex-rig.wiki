@@ -1,4 +1,6 @@
 ## Ubuntu 16.04+
+**Recent version of this page https://xmrig.com/docs/miner/ubuntu-build.**
+
 ```bash
 sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-dev
 git clone https://github.com/xmrig/xmrig.git
