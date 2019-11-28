@@ -19,7 +19,7 @@ Using Clang:
 ```bash
 pkg install git clang38 cmake libuv libmicrohttpd
 git clone https://github.com/safex/safex-rig.git
-cd xmrig
+cd safex-rig
 mkdir build
 cd build
 cmake ..
@@ -31,7 +31,7 @@ Using GCC:
 ```bash
 pkg install git gcc7 cmake libuv libmicrohttpd
 git clone https://github.com/safex/safex-rig.git
-cd xmrig
+cd safex-rig
 mkdir build
 cd build
 cmake -DCMAKE_C_COMPILER=gcc7 -DCMAKE_CXX_COMPILER=g++7 ..
