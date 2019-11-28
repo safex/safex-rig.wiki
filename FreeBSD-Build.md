@@ -1,5 +1,5 @@
 ## FreeBSD 11
-There are 2 different ways of installing XMRig on FreeBSD 11.
+There are 2 different ways of installing safex-rig on FreeBSD 11.
 
 Thanks [z3dm4n](https://github.com/xmrig/xmrig/issues/301) for these instructions.
 
