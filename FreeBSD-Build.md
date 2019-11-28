@@ -5,12 +5,12 @@ Thanks [z3dm4n](https://github.com/xmrig/xmrig/issues/301) for these instruction
 
 ### 1. Installation via the ports collection:
 ```bash
-cd /usr/ports/net-p2p/xmrig && make install clean
+cd /usr/ports/net-p2p/safex-rig && make install clean
 ```
 *or*
 ```bash
 cd /usr/ports/ports-mgmt/portmaster && make install clean
-portmaster net-p2p/xmrig
+portmaster net-p2p/safex-rig
 ```
 
 ### 2. Using binary packages and building XMRig from source:
@@ -18,7 +18,7 @@ portmaster net-p2p/xmrig
 Using Clang:
 ```bash
 pkg install git clang38 cmake libuv libmicrohttpd
-git clone https://github.com/xmrig/xmrig.git
+git clone https://github.com/safex/safex-rig.git
 cd xmrig
 mkdir build
 cd build
@@ -30,7 +30,7 @@ make
 Using GCC:
 ```bash
 pkg install git gcc7 cmake libuv libmicrohttpd
-git clone https://github.com/xmrig/xmrig.git
+git clone https://github.com/safex/safex-rig.git
 cd xmrig
 mkdir build
 cd build
@@ -42,4 +42,4 @@ make
 
 * `-DUV_LIBRARY=/usr/local/lib/libuv.a` Use static libuv version.
 * `-DMHD_LIBRARY=/usr/local/lib/libmicrohttpd.a` Use static libmicrohttpd version.
-* https://github.com/xmrig/xmrig/wiki/Windows-Build#additional-cmake-options
+* https://github.com/safex/safex-rig/wiki/Windows-Build#additional-cmake-options
