@@ -5,7 +5,7 @@ You need [Homebrew](https://brew.sh/) installed.
 ```
 brew install cmake libuv libmicrohttpd openssl hwloc
 git clone https://github.com/safex/safex-rig.git
-cd xmrig
+cd safex-rig
 mkdir build
 cd build
 cmake .. -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl
