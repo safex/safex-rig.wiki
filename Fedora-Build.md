@@ -1,7 +1,7 @@
 ## Fedora 25 or 26
 ```bash
 sudo dnf install -y git cmake gcc gcc-c++ libuv-static libstdc++-static libmicrohttpd-devel
-git clone https://github.com/xmrig/xmrig.git
+git clone https://github.com/safex/safex-rig.git
 cd xmrig
 mkdir build
 cd build
@@ -11,4 +11,4 @@ make
 
 ## Additional CMake options
 
-* https://github.com/xmrig/xmrig/wiki/Windows-Build#additional-cmake-options
+* https://github.com/safex/safex-rig/wiki/Windows-Build#additional-cmake-options
