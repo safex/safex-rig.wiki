@@ -1,1 +1,1 @@
-* https://github.com/xmrig/xmrig/blob/master/doc/API.md
+* https://github.com/safex/safex-rig/blob/master/doc/API.md
