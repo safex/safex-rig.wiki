@@ -1,6 +1,6 @@
 ## CentOS 7
 
-Thanks [Maxim-Mazurok](https://github.com/safex/safex-rig/issues/326) for these instructions
+Thanks [Maxim-Mazurok](https://github.com/xmrig/xmrig/issues/326) for these instructions
 
 ```bash
 sudo yum install -y epel-release
