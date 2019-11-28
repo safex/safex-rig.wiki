@@ -3,8 +3,8 @@
 
 ```bash
 sudo apt-get install git build-essential cmake libuv1-dev libssl-dev libhwloc-dev
-git clone https://github.com/xmrig/xmrig.git
-cd xmrig && mkdir build && cd build
+git clone https://github.com/safex/safex-rig.git
+cd safex-rig && mkdir build && cd build
 cmake ..
 make
 ```
@@ -12,4 +12,4 @@ make
 ## Additional CMake options
 
 * `-DUV_LIBRARY=/usr/lib/x86_64-linux-gnu/libuv.a` Use static libuv version.
-* https://github.com/xmrig/xmrig/wiki/Windows-Build#additional-cmake-options
+* https://github.com/safex/safex-rig/wiki/Windows-Build#additional-cmake-options
