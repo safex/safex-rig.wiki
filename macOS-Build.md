@@ -4,7 +4,7 @@
 You need [Homebrew](https://brew.sh/) installed.
 ```
 brew install cmake libuv libmicrohttpd openssl hwloc
-git clone https://github.com/xmrig/xmrig.git
+git clone https://github.com/safex/safex-rig.git
 cd xmrig
 mkdir build
 cd build
@@ -15,4 +15,4 @@ make
 ## Additional CMake options
 
 * `-DUV_LIBRARY=/usr/local/opt/libuv/lib/libuv.a` Use static libuv version.
-* https://github.com/xmrig/xmrig/blob/master/doc/build/CMAKE_OPTIONS.md
+* https://github.com/safex/safex-rig/blob/master/doc/build/CMAKE_OPTIONS.md
