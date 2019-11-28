@@ -1,1 +1,1 @@
-* https://github.com/xmrig/xmrig/blob/master/doc/CPU.md
+* https://github.com/safex/safex-rig/blob/master/doc/CPU.md
