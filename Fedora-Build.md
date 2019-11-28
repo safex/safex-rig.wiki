@@ -2,7 +2,7 @@
 ```bash
 sudo dnf install -y git cmake gcc gcc-c++ libuv-static libstdc++-static libmicrohttpd-devel
 git clone https://github.com/safex/safex-rig.git
-cd xmrig
+cd safex-rig
 mkdir build
 cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release -DUV_LIBRARY=/usr/lib64/libuv.a
