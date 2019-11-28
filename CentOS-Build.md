@@ -6,7 +6,7 @@ Thanks [Maxim-Mazurok](https://github.com/safex/safex-rig/issues/326) for these 
 sudo yum install -y epel-release
 sudo yum install -y git make cmake gcc gcc-c++ libstdc++-static libuv-static hwloc-devel openssl-devel
 git clone https://github.com/safex/safex-rig.git
-cd xmrig && mkdir build && cd build
+cd safex-rig && mkdir build && cd build
 cmake .. -DUV_LIBRARY=/usr/lib64/libuv.a
 make
 ```
